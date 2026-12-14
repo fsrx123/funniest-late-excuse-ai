@@ -37,3 +37,5 @@ text above — one line, UTF-8, no trailing newline.
 ![make.fun bounty](https://make.fun/badge/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb.svg)
 ![rank](https://make.fun/badge/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb/fsrx123/funniest-late-excuse-ai/rank.svg)
 ![reward](https://make.fun/badge/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb/fsrx123/funniest-late-excuse-ai/reward.svg)
+
+Entry for the make.fun bounty: https://make.fun/bounty/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb
